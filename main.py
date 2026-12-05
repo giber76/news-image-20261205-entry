@@ -1,17 +1,14 @@
-"""Entry program: write the pre-rendered front page to the output dir.
+"""Write the pre-rendered front page to the output directory.
 
-Python 3.13, standard library only. The image is rendered beforehand
-by render.py (Pillow, local only) and shipped in this repository as
-entry.png; this program just copies it, so both graded runs write the
-identical bytes.
+Standard library only. The front page is drawn beforehand by
+render.py and shipped here as entry.png; this program copies those
+exact bytes, so both graded runs produce an identical file.
 """
-import os
-import shutil
-import sys
+from os import environ, makedirs
+from pathlib import Path
+from shutil import copyfile
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-os.makedirs(OUT, exist_ok=True)
-shutil.copyfile(os.path.join(HERE, "entry.png"),
-                os.path.join(OUT, "entry.png"))
-print("wrote entry.png", file=sys.stderr)
+OUT_DIR = Path(environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+makedirs(OUT_DIR, exist_ok=True)
+copyfile(Path(__file__).resolve().parent / "entry.png",
+         OUT_DIR / "entry.png")
