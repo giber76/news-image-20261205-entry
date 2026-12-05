@@ -1,25 +1,29 @@
 # Stories — Saturday 5 December 2026
 
-Every story below happened, or was first reported, on 5 December 2026
-(in any time zone), except the space-weapon lead, whose new details
-were first reported by Reuters on 4 December and carried in the day's
-round-ups. Sources: Reuters, AP, BBC, Al Jazeera, The Hindu, NDTV and
-wire round-ups checked on 5 December 2026.
+45 stories. Every story below happened, or was first reported, on
+4–5 December 2026 (in any time zone), except the space-weapon lead,
+whose new details were first reported by Reuters on 4 December and
+carried in the day's round-ups. Nothing here is about a day before
+13 November 2026. Sources: Reuters, AP, BBC, Al Jazeera, The Hindu,
+NDTV, WSJ and wire round-ups checked on 5 December 2026. The v2
+front page (draw45.py) adds stories 39–45 and updates lead 2: the
+execution was confirmed on the evening of 5 December, after the v1
+page went out saying only that it was scheduled.
 
 ## Leads
 
 1. **Russian strikes kill 25 across Ukraine** — Drones and missiles
    hit Kyiv; a strike damages the German embassy and Berlin summons
    Moscow's envoy. (Reuters round-up, 5 Dec)
-2. **First US military execution in 65 years** — Supreme Court clears
-   the firing-squad execution of Fort Hood gunman Nidal Hasan, set for
-   Saturday. (AP/BBC, 5 Dec)
+2. **US executes Fort Hood gunman, first in 65 years** — A military
+   firing squad carries out the execution of Nidal Hasan on Saturday,
+   cleared by the Supreme Court. (BBC/Reuters, 5 Dec evening)
 3. **China fired a satellite weapon at a missile** — Reuters: in
    October a satellite fired a projectile at a missile launched from
    Earth, the first known test of its kind; the Pentagon is alarmed,
    Beijing silent. (Reuters, 4 Dec)
 
-## The day in brief
+## The day in brief (cards 4–15)
 
 4. Fire at Sarov nuclear research centre kills five; officials say no
    radiation risk. (5 Dec)
@@ -44,6 +48,9 @@ wire round-ups checked on 5 December 2026.
     summit. (5 Dec)
 15. Kim Jong Un wraps up first state visit to China after talks with
     Xi. (4–5 Dec)
+
+## Also in brief (16–45)
+
 16. Ex-PM Sheikh Hasina says she will return home in early December.
     (5 Dec)
 17. VP Duterte denounces 'persecution' as her impeachment trial opens
@@ -84,9 +91,20 @@ wire round-ups checked on 5 December 2026.
     (5 Dec)
 35. Amarinder Singh rejoins Congress, vowing a 'bloody good fight'
     in Punjab. (5 Dec)
-
-## Also today (ticker)
-
-36. Narang heads India's Olympic body.
-37. Rains and snow end Kashmir's dry spell.
-38. World Soil Day.
+36. Narang heads India's Olympic body. (5 Dec)
+37. Rains and snow end Kashmir's dry spell. (5 Dec)
+38. World Soil Day. (5 Dec)
+39. Pilot rescued after US fighter jet downed in the Strait of
+    Hormuz. (BBC, 5 Dec)
+40. Highway tunnel fire in China kills 26, state media reports.
+    (BBC, 5 Dec)
+41. MI6 chief accuses Russia of sabotage, assassinations and cyber
+    attacks. (BBC, 5 Dec)
+42. Greece tax site temporarily taken offline over cyber-attack.
+    (BBC, 5 Dec)
+43. Ghana and South Africa edge closer to the 2027 Women's World Cup
+    after topping their playoff pool. (Reuters, 5 Dec)
+44. Austria's Raphael Haaser wins his first World Cup race, the
+    Beaver Creek super-G. (Reuters, 5 Dec)
+45. Trump renames a California forest after film star John Wayne.
+    (BBC, 5 Dec)
